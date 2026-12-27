@@ -1,7 +1,7 @@
 # Salut, moi c’est Armstrong Euclador Ngaleu 👋
 
 **Ingénieur Réseau & Développeur Fullstack · Product Builder**  
-📍 Douala (Bonabéri), Cameroun · 🌍 Disponible en CDI, missions freelance & remote
+📍 Douala, Cameroun · 🌍 Disponible en CDI, missions freelance & remote
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-armstrongngaleu.netlify.app-0D9488?style=flat-square&logo=googlechrome&logoColor=white)](https://armstrongngaleu.netlify.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Armstrong%20Ngaleu-0B0F19?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/armstrong-euclador-ngaleu-714876325)
